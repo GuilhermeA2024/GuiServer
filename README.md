@@ -1,0 +1,2 @@
+# GuiServer
+Servidor do Gui
